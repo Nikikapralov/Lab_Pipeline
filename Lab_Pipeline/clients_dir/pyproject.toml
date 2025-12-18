@@ -1,0 +1,22 @@
+[project]
+name = "clients"
+version = "0.1.0"
+description = "A library for creating simple clients that communicate through the communication utils with the consumers. Clients send data."
+authors = [
+    {name = "Nikola Kapralov"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiokafka (>=0.12.0,<0.13.0)",
+    "asyncio (>=4.0.0,<5.0.0)",
+    "communication-utils @ file:///home/archardor/Desktop/Lab_Pipeline/communication_utils_dir"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.dependencies]
+communication-utils = {develop = true}

@@ -1,0 +1,27 @@
+[project]
+name = "consumers"
+version = "0.1.0"
+description = "A set of consumers that will pull from kafka and then subsequently process the data."
+authors = [
+    {name = "Nikola Kapralov"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "communication-utils @ file:///home/archardor/Desktop/Lab_Pipeline/communication_utils_dir",
+    "singleton (>=0.1.0,<0.2.0)"
+]
+
+[dependency-groups]
+dev = [
+    "asyncio (>=4.0.0,<5.0.0)",
+    "aiokafka (>=0.12.0,<0.13.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.dependencies]
+communication-utils = {develop = true}

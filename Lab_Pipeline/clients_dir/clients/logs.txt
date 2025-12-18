@@ -1,0 +1,573 @@
+2025-12-04 15:21:22,045,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 15:21:22,045,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 15:21:22,045,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 15:21:22,045,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 15:21:22,045,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 15:21:22,045,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 15:21:22,097,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 15:21:22,098,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 15:21:22,098,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 15:21:22,098,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 15:21:22,098,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 15:21:22,098,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 15:21:22,098,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 15:21:22,098,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 15:21:22,098,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 15:21:22,098,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 15:21:22,099,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 15:21:22,100,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:00:39,833,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:00:39,833,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:00:39,833,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:00:39,833,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:00:39,833,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:00:39,833,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:00:39,881,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:00:39,881,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:00:39,881,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:00:39,881,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:00:39,881,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:00:39,883,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:00:39,883,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:00:39,883,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:00:39,883,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:00:39,883,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:00:39,884,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:00:39,886,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:01:36,341,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:01:36,341,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:01:36,341,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:01:36,371,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:01:36,371,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:01:36,371,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:01:36,373,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:01:36,373,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:01:36,374,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:01:36,375,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:01:36,375,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:01:36,375,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:01:36,402,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:01:36,402,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:01:36,402,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:01:36,402,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:01:36,402,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:01:36,404,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:02:19,022,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:02:19,022,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:02:19,022,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:02:19,099,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:02:19,099,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:02:19,099,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:02:19,099,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:02:19,099,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:02:19,099,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:02:19,100,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:02:19,101,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:02:19,101,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:02:19,133,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:02:19,133,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:02:19,133,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:02:19,134,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:02:19,134,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:02:19,136,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:02:44,701,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:02:44,701,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:02:44,701,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:02:44,701,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:02:44,701,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:02:44,701,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:02:44,786,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:02:44,792,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:02:44,793,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:02:44,794,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:02:44,795,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:02:44,796,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:02:44,796,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:02:44,796,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:02:44,796,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:02:44,797,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:02:44,799,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:02:44,808,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:03:16,778,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:03:16,778,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:03:16,778,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:03:16,824,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:03:16,826,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:03:16,826,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:03:16,826,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:03:16,826,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:03:16,829,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:03:16,831,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:03:16,831,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:03:16,831,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:03:16,859,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:03:16,859,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:03:16,859,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:03:16,859,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:03:16,859,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:03:16,863,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:04:22,927,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:04:22,927,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:04:22,927,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:04:22,927,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:04:22,927,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:04:22,927,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:04:23,069,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:04:23,069,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:04:23,069,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:04:23,070,queue_connections.queue_producers.queue_producer_kafka,INFO,PCR_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:04:23,070,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:04:23,070,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:04:23,070,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:04:23,070,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:04:23,070,queue_connections.queue_producers.queue_producer_kafka,INFO,Photometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:04:23,070,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:04:23,083,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - PCR_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:04:23,084,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Photometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:04:50,795,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:04:50,795,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:04:50,795,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:04:50,795,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:04:50,796,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:04:50,796,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:04:50,872,queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:04:50,872,queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:04:50,872,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:04:50,872,queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:04:50,872,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:04:50,879,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:04:50,884,queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:04:50,884,queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:04:50,884,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:04:50,884,queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:04:50,884,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:04:50,887,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:05:29,280,__main__,ERROR,Unexpected error occurred. Program shutting down.
+Traceback (most recent call last):
+  File "/home/archardor/Desktop/Lab_Pipeline/clients/main.py", line 63, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients/main.py", line 56, in main
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients/machine_clients/simple_machine/simple_machine_client.py", line 63, in run
+    async for file_path in file_paths:
+                           ^^^^^^^^^^
+TypeError: 'async for' requires an object with __aiter__ method, got list
+2025-12-04 16:06:01,058,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:06:01,059,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:06:01,059,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:06:01,059,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:06:01,059,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:06:01,059,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:06:01,133,queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:06:01,134,queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:06:01,134,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 16:06:01,134,queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:06:01,134,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:06:01,134,queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:06:01,134,queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:06:01,134,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:06:01,134,queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-04 16:06:01,134,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 16:06:01,136,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 16:06:01,136,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 18:34:41,868,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 18:34:41,869,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 18:34:41,869,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 18:34:41,869,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-04 18:34:41,869,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-04 18:34:41,869,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-04 18:34:41,894,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-04 18:34:41,895,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-04 18:34:41,896,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-04 18:34:41,896,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-04 18:34:41,896,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-04 18:34:41,896,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-04 18:34:41,900,__main__,ERROR,Unexpected error occurred. Program shutting down.
+Traceback (most recent call last):
+  File "/home/archardor/Desktop/Lab_Pipeline/clients/main.py", line 63, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients/main.py", line 56, in main
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients/machine_clients/simple_machine/simple_machine_client.py", line 71, in run
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients/machine_clients/simple_machine/simple_machine_client.py", line 47, in _send_message
+    await queue_producer.upload(message=message_json, topic=topic, encoding=message.encoding)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients/queue_connections/queue_producers/queue_producer_kafka.py", line 26, in upload
+    await self.queue_producer.start()
+  File "/home/archardor/Desktop/Lab_Pipeline/.venv/lib/python3.14/site-packages/aiokafka/producer/producer.py", line 352, in start
+    await self.client.bootstrap()
+  File "/home/archardor/Desktop/Lab_Pipeline/.venv/lib/python3.14/site-packages/aiokafka/client.py", line 266, in bootstrap
+    raise KafkaConnectionError(f"Unable to bootstrap from {self.hosts}")
+aiokafka.errors.KafkaConnectionError: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+2025-12-05 04:17:39,896,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-05 04:17:39,896,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-05 04:17:39,896,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-05 04:17:39,896,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', experiment_index=0, encoding='utf-8')
+2025-12-05 04:17:39,896,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', experiment_index=1, encoding='utf-8')
+2025-12-05 04:17:39,896,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', experiment_index=2, encoding='utf-8')
+2025-12-05 04:17:39,911,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-05 04:17:39,912,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-05 04:17:39,912,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-05 04:17:39,912,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-05 04:17:39,912,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-05 04:17:39,912,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-05 04:17:39,915,__main__,ERROR,Unexpected error occurred. Program shutting down.
+Traceback (most recent call last):
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 63, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 56, in main
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 70, in run
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 46, in _send_message
+    await queue_producer.upload(message=message_json, topic=topic, encoding=message.encoding)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/.venv/lib/python3.14/site-packages/communication_utils/queue_connections/queue_producers/queue_producer_kafka.py", line 26, in upload
+    await self.queue_producer.start()
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/.venv/lib/python3.14/site-packages/aiokafka/producer/producer.py", line 352, in start
+    await self.client.bootstrap()
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/.venv/lib/python3.14/site-packages/aiokafka/client.py", line 266, in bootstrap
+    raise KafkaConnectionError(f"Unable to bootstrap from {self.hosts}")
+aiokafka.errors.KafkaConnectionError: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+2025-12-05 04:40:43,286,__main__,ERROR,Unexpected error occurred. Program shutting down.
+Traceback (most recent call last):
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 63, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 56, in main
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 59, in run
+    message: M = self._generate_message(file_path)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 48, in _generate_message
+    new_message: M = self.message_class(
+                     ~~~~~~~~~~~~~~~~~~^
+        result_file_path=file_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        encoding="utf-8",
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: ResultMessage.__init__() missing 1 required positional argument: 'experiment_index'
+2025-12-05 04:40:59,034,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', encoding='utf-8')
+2025-12-05 04:40:59,034,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', encoding='utf-8')
+2025-12-05 04:40:59,034,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', encoding='utf-8')
+2025-12-05 04:40:59,034,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', encoding='utf-8')
+2025-12-05 04:40:59,034,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', encoding='utf-8')
+2025-12-05 04:40:59,034,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', encoding='utf-8')
+2025-12-05 04:40:59,050,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-05 04:40:59,050,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-05 04:40:59,050,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-05 04:40:59,051,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-05 04:40:59,051,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-05 04:40:59,051,aiokafka,ERROR,Unable connect to "localhost:9092": Multiple exceptions: [Errno 111] Connect call failed ('::1', 9092, 0, 0), [Errno 111] Connect call failed ('127.0.0.1', 9092)
+2025-12-05 04:40:59,055,__main__,ERROR,Unexpected error occurred. Program shutting down.
+Traceback (most recent call last):
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 63, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 56, in main
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 66, in run
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 44, in _send_message
+    await queue_producer.upload(message=message_json, topic=topic, encoding=message.encoding)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/.venv/lib/python3.14/site-packages/communication_utils/queue_connections/queue_producers/queue_producer_kafka.py", line 26, in upload
+    await self.queue_producer.start()
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/.venv/lib/python3.14/site-packages/aiokafka/producer/producer.py", line 352, in start
+    await self.client.bootstrap()
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/.venv/lib/python3.14/site-packages/aiokafka/client.py", line 266, in bootstrap
+    raise KafkaConnectionError(f"Unable to bootstrap from {self.hosts}")
+aiokafka.errors.KafkaConnectionError: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+2025-12-05 04:51:01,199,__main__,ERROR,Unexpected error occurred. Program shutting down.
+Traceback (most recent call last):
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 63, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 56, in main
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 54, in run
+    message: M = self._generate_message(file_path)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 42, in _generate_message
+    new_message: M = self.message_class(
+                     ~~~~~~~~~~~~~~~~~~^
+        result_file_path=file_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        encoding="utf-8",
+        ^^^^^^^^^^^^^^^^^
+        type=self.class_type
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: ResultMessage.__init__() got an unexpected keyword argument 'type'
+2025-12-05 04:51:28,493,__main__,ERROR,Unexpected error occurred. Program shutting down.
+Traceback (most recent call last):
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 63, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 56, in main
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 54, in run
+    message: M = self._generate_message(file_path)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 42, in _generate_message
+    new_message: M = self.message_class(
+                     ~~~~~~~~~~~~~~~~~~^
+        result_file_path=file_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        encoding="utf-8",
+        ^^^^^^^^^^^^^^^^^
+        type=self.class_type
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: ResultMessage.__init__() got an unexpected keyword argument 'type'
+2025-12-05 04:52:45,641,__main__,ERROR,Unexpected error occurred. Program shutting down.
+Traceback (most recent call last):
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 63, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 56, in main
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 54, in run
+    message: M = self._generate_message(file_path)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 42, in _generate_message
+    new_message: M = self.message_class(
+                     ~~~~~~~~~~~~~~~~~~^
+        result_file_path=file_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        encoding="utf-8",
+        ^^^^^^^^^^^^^^^^^
+        type=self.class_type
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: ResultMessage.__init__() got an unexpected keyword argument 'type'
+2025-12-05 04:55:12,016,__main__,ERROR,Unexpected error occurred. Program shutting down.
+Traceback (most recent call last):
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 63, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 56, in main
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 54, in run
+    message: M = self._generate_message(file_path)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 42, in _generate_message
+    new_message: M = self.message_class(
+                     ~~~~~~~~~~~~~~~~~~^
+        result_file_path=file_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        encoding="utf-8",
+        ^^^^^^^^^^^^^^^^^
+        type=self.class_type
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: ResultMessage.__init__() got an unexpected keyword argument 'type'
+2025-12-05 04:55:57,326,__main__,ERROR,Unexpected error occurred. Program shutting down.
+Traceback (most recent call last):
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 63, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/main.py", line 56, in main
+    await asyncio.gather(*tasks)
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 54, in run
+    message: M = self._generate_message(file_path)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/archardor/Desktop/Lab_Pipeline/clients_dir/clients/machine_clients/simple_machine/simple_machine_client.py", line 42, in _generate_message
+    new_message: M = self.message_class(
+                     ~~~~~~~~~~~~~~~~~~^
+        result_file_path=file_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        encoding="utf-8",
+        ^^^^^^^^^^^^^^^^^
+        type=self.class_type
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: ResultMessage.__init__() got an unexpected keyword argument 'type'
+2025-12-05 04:56:14,194,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='SimpleMachineClient', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', encoding='utf-8')
+2025-12-05 04:56:14,194,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='SimpleMachineClient', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', encoding='utf-8')
+2025-12-05 04:56:14,195,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='SimpleMachineClient', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', encoding='utf-8')
+2025-12-05 04:56:14,195,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='SimpleMachineClient', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', encoding='utf-8')
+2025-12-05 04:56:14,195,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='SimpleMachineClient', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', encoding='utf-8')
+2025-12-05 04:56:14,195,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='SimpleMachineClient', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', encoding='utf-8')
+2025-12-05 04:56:14,335,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 04:56:14,335,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 04:56:14,336,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='SimpleMachineClient', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', encoding='utf-8')
+2025-12-05 04:56:14,336,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 04:56:14,336,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='SimpleMachineClient', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', encoding='utf-8')
+2025-12-05 04:56:14,337,machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='SimpleMachineClient', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', encoding='utf-8')
+2025-12-05 04:56:14,338,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 04:56:14,338,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 04:56:14,338,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='SimpleMachineClient', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', encoding='utf-8')
+2025-12-05 04:56:14,338,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 04:56:14,338,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='SimpleMachineClient', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', encoding='utf-8')
+2025-12-05 04:56:14,339,machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='SimpleMachineClient', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', encoding='utf-8')
+2025-12-05 04:57:09,607,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='PCRThermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', encoding='utf-8')
+2025-12-05 04:57:09,607,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='PCRThermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', encoding='utf-8')
+2025-12-05 04:57:09,607,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='PCRThermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', encoding='utf-8')
+2025-12-05 04:57:09,607,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', encoding='utf-8')
+2025-12-05 04:57:09,607,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', encoding='utf-8')
+2025-12-05 04:57:09,607,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', encoding='utf-8')
+2025-12-05 04:57:09,676,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 04:57:09,676,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 04:57:09,676,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='PCRThermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', encoding='utf-8')
+2025-12-05 04:57:09,676,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 04:57:09,676,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='PCRThermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', encoding='utf-8')
+2025-12-05 04:57:09,677,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='PCRThermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', encoding='utf-8')
+2025-12-05 04:57:09,680,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 04:57:09,680,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 04:57:09,681,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', encoding='utf-8')
+2025-12-05 04:57:09,681,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 04:57:09,681,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', encoding='utf-8')
+2025-12-05 04:57:09,681,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', encoding='utf-8')
+2025-12-05 06:27:25,798,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', encoding='utf-8')
+2025-12-05 06:27:25,798,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', encoding='utf-8')
+2025-12-05 06:27:25,798,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', encoding='utf-8')
+2025-12-05 06:27:25,799,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', encoding='utf-8')
+2025-12-05 06:27:25,799,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', encoding='utf-8')
+2025-12-05 06:27:25,799,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', encoding='utf-8')
+2025-12-05 06:27:25,900,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:27:25,900,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:27:25,900,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', encoding='utf-8')
+2025-12-05 06:27:25,900,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:27:25,900,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', encoding='utf-8')
+2025-12-05 06:27:25,904,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', encoding='utf-8')
+2025-12-05 06:27:25,913,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:27:25,913,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:27:25,913,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', encoding='utf-8')
+2025-12-05 06:27:25,913,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:27:25,913,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', encoding='utf-8')
+2025-12-05 06:27:25,915,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', encoding='utf-8')
+2025-12-05 06:29:54,086,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', encoding='utf-8')
+2025-12-05 06:29:54,086,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', encoding='utf-8')
+2025-12-05 06:29:54,086,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', encoding='utf-8')
+2025-12-05 06:29:54,086,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', encoding='utf-8')
+2025-12-05 06:29:54,086,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', encoding='utf-8')
+2025-12-05 06:29:54,086,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', encoding='utf-8')
+2025-12-05 06:29:54,145,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:29:54,145,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:29:54,145,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', encoding='utf-8')
+2025-12-05 06:29:54,145,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:29:54,145,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', encoding='utf-8')
+2025-12-05 06:29:54,148,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', encoding='utf-8')
+2025-12-05 06:29:54,148,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:29:54,148,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:29:54,148,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', encoding='utf-8')
+2025-12-05 06:29:54,148,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:29:54,148,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', encoding='utf-8')
+2025-12-05 06:29:54,149,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', encoding='utf-8')
+2025-12-05 06:30:53,775,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', encoding='utf-8')
+2025-12-05 06:30:53,775,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', encoding='utf-8')
+2025-12-05 06:30:53,775,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 generated message - ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', encoding='utf-8')
+2025-12-05 06:30:53,775,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', encoding='utf-8')
+2025-12-05 06:30:53,775,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', encoding='utf-8')
+2025-12-05 06:30:53,775,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 generated message - ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', encoding='utf-8')
+2025-12-05 06:30:53,838,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:30:53,838,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:30:53,838,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_1.csv', encoding='utf-8')
+2025-12-05 06:30:53,838,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Spectrophotometer_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:30:53,838,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_2.csv', encoding='utf-8')
+2025-12-05 06:30:53,840,clients.machine_clients.simple_machine.simple_machine_client,INFO,Spectrophotometer_1 sent message to queue - Spectrophotometer_producer_connection: ResultMessage(type='Spectrophotometer', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/photometer/photometer_3.csv', encoding='utf-8')
+2025-12-05 06:30:53,840,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:30:53,840,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:30:53,840,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_1.csv', encoding='utf-8')
+2025-12-05 06:30:53,840,communication_utils.queue_connections.queue_producers.queue_producer_kafka,INFO,Thermocycler_producer_connection sent message to topic my_topic - SUCCESS.
+2025-12-05 06:30:53,840,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_3.csv', encoding='utf-8')
+2025-12-05 06:30:53,842,clients.machine_clients.simple_machine.simple_machine_client,INFO,Thermocycler_1 sent message to queue - Thermocycler_producer_connection: ResultMessage(type='PCR_Thermocycler', result_file_path='/home/archardor/Desktop/Lab_Pipeline/clients/data_files/pcr_thermocycler/pcr_thermocycler_2.csv', encoding='utf-8')

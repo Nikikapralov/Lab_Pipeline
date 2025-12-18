@@ -1,0 +1,18 @@
+[project]
+name = "communication-utils"
+version = "0.1.0"
+description = "A set of utility classes for communication between services. Includes standardized Message, Loggers, KafkaConnections classes."
+authors = [
+    {name = "Nikola Kapralv"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiokafka (>=0.12.0,<0.13.0)",
+    "asyncio (>=4.0.0,<5.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
